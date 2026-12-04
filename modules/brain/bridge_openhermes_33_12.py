@@ -20,9 +20,9 @@
 
 # ==============================================================================
 # PROJET : NATACHA - Assistant IA Distribué & Autonome
-# VERSION : 33.12 (Résilience llama-server & Voyage Temporel Actualités)
+# VERSION : 33.13 (Résilience llama-server & Voyage Temporel Actualités)
 # AUTEUR : Thierry VIEIL
-# DATE : 03 Mai 2026
+# DATE : 05 Décembre 2026
 # ENVIRONNEMENT : Ubuntu / Python 3 (Cerveau Central)
 # MATÉRIEL : core ultra 9 
 # ==============================================================================
@@ -607,5 +607,5 @@ if not connecte:
     exit(1)
 
 threading.Thread(target=worker_natacha, daemon=True).start()
-print(f"🚀 Natacha v33.12au en ligne. (DB: {CHROMA_DIR})")
+print(f"🚀 Natacha v33.13 en ligne. (DB: {CHROMA_DIR})")
 client.loop_forever()
